@@ -37,7 +37,7 @@ Jingle all the way
 |------------|----------|-------|
 | `title`    | yes      | Also sets the URL: `/songs/jingle-bells/` |
 | `category` | no       | `Carols`, `Traditional`, `Classics` (default), `Pop`, `Novelty`, `Hanukkah` |
-| `video`    | no       | YouTube link for **Hear the melody**. If it's blank, the button searches YouTube for the title. |
+| `video`    | no       | Hand-picked YouTube link for **Hear the melody**. The button only appears when this is set. |
 | `aliases`  | no       | Other names people might search for |
 | `melody`, `lyricsBy` | no | Shown under the title |
 

@@ -9,9 +9,6 @@ export async function getStaticPaths() {
 
 const { song } = Astro.props;
 const base = import.meta.env.BASE_URL;
-const melodyUrl =
-  song.video ||
-  `https://www.youtube.com/results?search_query=${encodeURIComponent(`${song.title} lyrics`)}`;
 const stanzas = song.lyrics.split(/\n\s*\n/).map((s) => s.split("\n"));
 ---
 <Base title={song.title} description={`Lyrics for ${song.title}`}>
@@ -38,10 +35,12 @@ const stanzas = song.lyrics.split(/\n\s*\n/).map((s) => s.split("\n"));
         {song.lyricsBy && <span>Lyrics: {song.lyricsBy}</span>}
       </p>
     )}
-    <a class="melody-link" href={melodyUrl} target="_blank" rel="noopener">
-      <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>
-      Hear the melody
-    </a>
+    {song.video && (
+      <a class="melody-link" href={song.video} target="_blank" rel="noopener">
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>
+        Hear the melody
+      </a>
+    )}
     <div class="lyrics">
       {stanzas.map((lines) => <p>{lines.map((l) => <span class="line">{l}</span>)}</p>)}
     </div>
