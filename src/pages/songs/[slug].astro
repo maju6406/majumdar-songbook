@@ -1,10 +1,10 @@
 ---
 import Base from "../../layouts/Base.astro";
 import ThemeToggle from "../../components/ThemeToggle.astro";
-import { songs } from "../../lib/songs.js";
+import { getSongs } from "../../lib/songs.js";
 
-export function getStaticPaths() {
-  return songs.map((song) => ({ params: { slug: song.slug }, props: { song } }));
+export async function getStaticPaths() {
+  return (await getSongs()).map((song) => ({ params: { slug: song.slug }, props: { song } }));
 }
 
 const { song } = Astro.props;
@@ -34,6 +34,12 @@ const stanzas = song.lyrics.split(/\n\s*\n/).map((s) => s.split("\n"));
         {song.melody && <span>Melody: {song.melody}</span>}
         {song.lyricsBy && <span>Lyrics: {song.lyricsBy}</span>}
       </p>
+    )}
+    {song.video && (
+      <a class="melody-link" href={song.video} target="_blank" rel="noopener">
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>
+        Hear the melody
+      </a>
     )}
     <div class="lyrics">
       {stanzas.map((lines) => <p>{lines.map((l) => <span class="line">{l}</span>)}</p>)}

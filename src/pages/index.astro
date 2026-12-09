@@ -1,9 +1,10 @@
 ---
 import Base from "../layouts/Base.astro";
 import ThemeToggle from "../components/ThemeToggle.astro";
-import { songs, categoryNames } from "../lib/songs.js";
+import { getSongs, CATEGORIES } from "../lib/songs.js";
+const songs = await getSongs();
 const base = import.meta.env.BASE_URL;
-const used = categoryNames.filter((c) => songs.some((s) => s.category === c));
+const used = CATEGORIES.filter((c) => songs.some((s) => s.category === c));
 ---
 <Base>
   <Fragment slot="header">
@@ -23,7 +24,7 @@ const used = categoryNames.filter((c) => songs.some((s) => s.category === c));
 
   <ul class="song-list" id="song-list">
     {songs.map((s) => (
-      <li data-title={s.title} data-category={s.category}>
+      <li data-search={[s.title, ...s.aliases, s.lyrics.split("\n", 1)[0]].join(" ")} data-category={s.category}>
         <a href={`${base}songs/${s.slug}/`}>
           <span class="song-title">{s.title}</span>
           <span class="song-cat">{s.category}</span>

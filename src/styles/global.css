@@ -121,6 +121,11 @@ main {
 .song .song-cat { margin: 0; color: var(--accent); }
 .song h1 { margin: 0.25rem 0 0.5rem; font: 600 1.75rem/1.2 var(--serif); text-wrap: balance; }
 .song-info { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; margin: 0; color: var(--muted); font-style: italic; }
+.melody-link {
+  display: inline-flex; align-items: center; gap: 0.4rem; min-height: 44px;
+  margin-top: 0.75rem; padding: 0 1rem; border-radius: 999px;
+  background: var(--accent-soft); color: var(--accent); font-weight: 600; text-decoration: none;
+}
 .lyrics { margin-top: 1.5rem; font: var(--lyric-size)/1.7 var(--serif); }
 .lyrics p { margin: 0 0 1.25em; }
 .lyrics .line { display: block; padding-left: 1em; text-indent: -1em; }
