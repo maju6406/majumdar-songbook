@@ -4,7 +4,7 @@ const norm = (s) =>
 const input = document.getElementById("q");
 const items = [...document.querySelectorAll("#song-list li")].map((li) => ({
   li,
-  text: norm(li.dataset.title),
+  text: norm(li.dataset.search),
   category: li.dataset.category,
 }));
 const chips = [...document.querySelectorAll(".chip")];

@@ -12,20 +12,36 @@ Lyrics for family holiday sing-alongs. It's a mobile-first static site built wit
 - Use light, dark, or system theme
 - Keeps your screen on while a song is open
 - Share a song with your phone's share sheet
+- **Hear the melody** opens a hand-picked YouTube video
 
 ## Add a song
 
-1. Create a `.txt` file in `songs/`:
+Create `songs/<song-title>.md`, for example `songs/jingle-bells.md`:
 
-   | line | content                            |
-   |------|------------------------------------|
-   | 1    | Title                              |
-   | 2    | Melody (optional, leave blank)     |
-   | 3    | Lyrics by (optional, leave blank)  |
-   | 4+   | Lyrics. Blank lines separate verses |
+```md
+---
+title: "Jingle Bells"
+category: Traditional
+video: "https://www.youtube.com/watch?v=..."
+aliases: ["One Horse Open Sleigh"]
+---
 
-2. (Optional) Add the file name, without `.txt`, to a category in `songs/categories.json`.
-   Songs that aren't listed show up under **Classics**.
+Dashing through the snow
+In a one-horse open sleigh
+
+Jingle bells, jingle bells
+Jingle all the way
+```
+
+| field      | required | notes |
+|------------|----------|-------|
+| `title`    | yes      | Also sets the URL: `/songs/jingle-bells/` |
+| `category` | no       | `Carols`, `Traditional`, `Classics` (default), `Pop`, `Novelty`, `Hanukkah` |
+| `video`    | no       | YouTube link for **Hear the melody**. If it's blank, the button searches YouTube for the title. |
+| `aliases`  | no       | Other names people might search for |
+| `melody`, `lyricsBy` | no | Shown under the title |
+
+Blank lines separate verses. The build fails with a clear message if a field is invalid.
 
 ## Develop
 
