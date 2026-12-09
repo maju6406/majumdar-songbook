@@ -1,31 +1,42 @@
-# Elektroninen sitsilaulukirja
+# The Majumdar Songbook
 
-This is an electronic version of songbook for sitsit. All the songs in this repo are mostly as they are in TKO-äly ry official songbook. The site itself is hosted in https://laulum.me
+Lyrics for family holiday sing-alongs. It's a mobile-first static site built with [Astro](https://astro.build) and hosted on GitHub Pages.
 
-## Want to add a song? Make a pull request!
+**Live:** https://maju6406.github.io/majumdar-songbook/
 
-Song lyrics are stored in the songs/ directory. If you want to add a song, create a new txt file in the directory with the song lyrics in it.
+## Features
 
-The lyrics file format is:
+- Search songs and filter them by category
+- Install it to your home screen. It works offline once it's loaded.
+- Change the lyric text size
+- Use light, dark, or system theme
+- Keeps your screen on while a song is open
+- Share a song with your phone's share sheet
 
-| line nr |                      |
-|---------|----------------------|
-| 1       | Title                |
-| 2       | Melody               |
-| 3       | Credits for lyrics   |
-| 4       | 1st line of lyrics   |
-| 5       | 2nd line of lyrics   |
+## Add a song
 
-A good example would be gurulassa.txt
+1. Create a `.txt` file in `songs/`:
 
-| line nr | content                      | notes                                                      |
-|---------|------------------------------|------------------------------------------------------------|
-| 1       | Gurulassa                    | Title of the song                                          |
-| 2       | Puistossa                    | Original melody for the song                               |
-| 3       | Ada                          | Credits for the creator of the lyrics                      |
-| 4       |                              | empty lines in the beginning will be automatically removed |
-| 5       | Gurulassa ilta viilenee.     |
-| 6       | Topi lämpimikseen koodailee. |
-| ...     | ...                          |
+   | line | content                            |
+   |------|------------------------------------|
+   | 1    | Title                              |
+   | 2    | Melody (optional, leave blank)     |
+   | 3    | Lyrics by (optional, leave blank)  |
+   | 4+   | Lyrics. Blank lines separate verses |
 
-Melody and credits can be left empty, but don't start the lyrics itself before line 4. So if you don't want to add melody or credits, leave lines 2 and 3 empty in the file. When you create a pull request, Netlify should automatically create a preview page, where you can make sure your song is correctly formatted.
+2. (Optional) Add the file name, without `.txt`, to a category in `songs/categories.json`.
+   Songs that aren't listed show up under **Classics**.
+
+## Develop
+
+Requires Node 22.23.4+ (see `.nvmrc`).
+
+```sh
+npm install
+npm run dev      # http://localhost:4321/majumdar-songbook/
+npm run build    # outputs to dist/
+npm run preview
+```
+
+Every push to `master` deploys automatically through `.github/workflows/deploy.yml`.
+One-time setup: **Settings → Pages → Source: GitHub Actions**.

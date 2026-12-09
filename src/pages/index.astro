@@ -1,0 +1,41 @@
+---
+import Base from "../layouts/Base.astro";
+import ThemeToggle from "../components/ThemeToggle.astro";
+import { songs, categoryNames } from "../lib/songs.js";
+const base = import.meta.env.BASE_URL;
+const used = categoryNames.filter((c) => songs.some((s) => s.category === c));
+---
+<Base>
+  <Fragment slot="header">
+    <h1 class="brand">The Majumdar Songbook</h1>
+    <ThemeToggle />
+  </Fragment>
+
+  <form class="search" role="search" id="search-form">
+    <label class="visually-hidden" for="q">Search songs</label>
+    <input id="q" type="search" placeholder="Search songs…" autocomplete="off" enterkeyhint="go" />
+  </form>
+
+  <div class="chips" role="group" aria-label="Filter by category">
+    <button type="button" class="chip" data-category="" aria-pressed="true">All</button>
+    {used.map((c) => <button type="button" class="chip" data-category={c} aria-pressed="false">{c}</button>)}
+  </div>
+
+  <ul class="song-list" id="song-list">
+    {songs.map((s) => (
+      <li data-title={s.title} data-category={s.category}>
+        <a href={`${base}songs/${s.slug}/`}>
+          <span class="song-title">{s.title}</span>
+          <span class="song-cat">{s.category}</span>
+        </a>
+      </li>
+    ))}
+  </ul>
+  <p class="empty" id="empty" hidden>No songs match. Try a different word.</p>
+
+  <footer class="footer">Thank you Tim Nelson!!</footer>
+</Base>
+
+<script>
+  import "../scripts/search.js";
+</script>

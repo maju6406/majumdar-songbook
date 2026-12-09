@@ -1,0 +1,47 @@
+---
+import Base from "../../layouts/Base.astro";
+import ThemeToggle from "../../components/ThemeToggle.astro";
+import { songs } from "../../lib/songs.js";
+
+export function getStaticPaths() {
+  return songs.map((song) => ({ params: { slug: song.slug }, props: { song } }));
+}
+
+const { song } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const stanzas = song.lyrics.split(/\n\s*\n/).map((s) => s.split("\n"));
+---
+<Base title={song.title} description={`Lyrics for ${song.title}`}>
+  <Fragment slot="header">
+    <a class="icon-btn" href={base} aria-label="All songs">
+      <svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M15 5l-7 7 7 7"/></svg>
+    </a>
+    <div class="tools">
+      <button class="icon-btn text-btn" type="button" id="smaller" aria-label="Smaller text">A−</button>
+      <button class="icon-btn text-btn" type="button" id="larger" aria-label="Larger text">A+</button>
+      <button class="icon-btn" type="button" id="share" aria-label="Share song">
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg>
+      </button>
+      <ThemeToggle />
+    </div>
+  </Fragment>
+
+  <article class="song">
+    <p class="song-cat">{song.category}</p>
+    <h1>{song.title}</h1>
+    {(song.melody || song.lyricsBy) && (
+      <p class="song-info">
+        {song.melody && <span>Melody: {song.melody}</span>}
+        {song.lyricsBy && <span>Lyrics: {song.lyricsBy}</span>}
+      </p>
+    )}
+    <div class="lyrics">
+      {stanzas.map((lines) => <p>{lines.map((l) => <span class="line">{l}</span>)}</p>)}
+    </div>
+  </article>
+  <p class="toast" id="toast" role="status" aria-live="polite"></p>
+</Base>
+
+<script>
+  import "../../scripts/song.js";
+</script>
