@@ -2,6 +2,7 @@
 title: "Dreidel Song"
 category: Hanukkah
 video: "https://www.youtube.com/watch?v=ETPlDKT4hdM"
+sheetMusic: "https://www.gmajormusictheory.org/Freebies/Primer/pIHaveALittleDreidel/pIHaveALittleDreidel.pdf"
 ---
 
 I have a little dreidel

@@ -2,6 +2,7 @@
 title: "The Twelve Days of Christmas"
 category: Traditional
 video: "https://www.youtube.com/watch?v=VHhBiUrk5ew"
+sheetMusic: "https://www.christmasmusicsongs.com/PDFtwelvedays/twelve-days-of-christmas-sheet-music.pdf"
 ---
 
 On the first day of Christmas, my true love sent to me

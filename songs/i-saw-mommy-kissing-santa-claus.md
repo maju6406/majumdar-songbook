@@ -2,6 +2,7 @@
 title: "I Saw Mommy Kissing Santa Claus"
 category: Novelty
 video: "https://www.youtube.com/watch?v=_EzDUBT_Ocw"
+sheetMusic: "https://www.singing-bell.com/wp-content/uploads/2021/10/I-saw-mommy-kissing-Santa-Claus_Singing-Bell_PDF.pdf"
 ---
 
 I saw Mommy kissing Santa Claus

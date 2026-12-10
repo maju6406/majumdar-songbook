@@ -2,6 +2,7 @@
 title: "The Little Drummer Boy"
 category: Carols
 video: "https://www.youtube.com/watch?v=QQj3XyIOGZs"
+sheetMusic: "https://www.singing-bell.com/wp-content/uploads/2015/10/Little-Drummer-Boy_Singing-Bell.compressed.pdf"
 ---
 
 Come they told me

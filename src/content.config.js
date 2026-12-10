@@ -15,6 +15,7 @@ const songs = defineCollection({
     title: z.string().min(1),
     category: z.enum(CATEGORIES).default("Classics"),
     video: youtube.default(""),
+    sheetMusic: z.url({ protocol: /^https$/ }).optional(),
     melody: z.string().optional(),
     lyricsBy: z.string().optional(),
     aliases: z.array(z.string()).default([]),

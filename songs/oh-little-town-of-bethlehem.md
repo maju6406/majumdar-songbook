@@ -2,6 +2,7 @@
 title: "Oh Little Town of Bethlehem"
 category: Carols
 video: "https://www.youtube.com/watch?v=sI7_TGZaOIE"
+sheetMusic: "https://www.singing-bell.com/wp-content/uploads/2018/10/O-Little-town-of-Bethlehem_Singing-Bell.pdf"
 ---
 
 Oh little town of Bethlehem, how still we see thee lie

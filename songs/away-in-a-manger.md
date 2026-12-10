@@ -2,6 +2,7 @@
 title: "Away In A Manger"
 category: Carols
 video: "https://www.youtube.com/watch?v=GeXQaoeYfcA"
+sheetMusic: "https://www.singing-bell.com/wp-content/uploads/2021/10/Away-in-a-manger_PianoBeginners_Singing-Bell.pdf"
 ---
 
 Away in a manger,

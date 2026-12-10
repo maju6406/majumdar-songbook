@@ -2,6 +2,7 @@
 title: "Santa Claus is Coming to Town"
 category: Classics
 video: "https://www.youtube.com/watch?v=nV5apHXHwkE"
+sheetMusic: "https://www.singing-bell.com/wp-content/uploads/2021/09/Santa-Claus-is-coming-to-town_PianoBeginners_Singing-Bell.pdf"
 ---
 
 You better watch out

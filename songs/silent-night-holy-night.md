@@ -2,6 +2,7 @@
 title: "Silent Night, Holy Night"
 category: Carols
 video: "https://www.youtube.com/watch?v=nEH7_2c644Q"
+sheetMusic: "https://www.singing-bell.com/wp-content/uploads/2021/09/Silent-night_PianoBeginners_Singing-Bell.pdf"
 ---
 
 Silent night, holy night,

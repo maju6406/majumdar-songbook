@@ -2,6 +2,7 @@
 title: "Hark The Herald Angels Sing"
 category: Carols
 video: "https://www.youtube.com/watch?v=xqooC4ZG75Y"
+sheetMusic: "https://www.singing-bell.com/wp-content/uploads/2021/09/HarkTheHerald_PianoBeginners_Singing-bell.pdf"
 ---
 
 Hark! the Herald Angels sing,

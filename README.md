@@ -13,6 +13,9 @@ Lyrics for family holiday sing-alongs. It's a mobile-first static site built wit
 - Keeps your screen on while a song is open
 - Share a song with your phone's share sheet
 - **Hear the melody** opens a hand-picked YouTube video
+- **Sheet music** opens a PDF or its download page when available
+
+Video (film strip) and sheet music (music note) icons stay in the upper-right toolbar while you scroll.
 
 ## Add a song
 
@@ -38,6 +41,7 @@ Jingle all the way
 | `title`    | yes      | Also sets the URL: `/songs/jingle-bells/` |
 | `category` | no       | `Carols`, `Traditional`, `Classics` (default), `Pop`, `Novelty`, `Hanukkah` |
 | `video`    | no       | Hand-picked YouTube link for **Hear the melody**. The button only appears when this is set. |
+| `sheetMusic` | no     | HTTPS link to a free score PDF or the page that offers it. Omit when no free score is available. |
 | `aliases`  | no       | Other names people might search for |
 | `melody`, `lyricsBy` | no | Shown under the title |
 

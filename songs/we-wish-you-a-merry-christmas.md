@@ -2,6 +2,7 @@
 title: "We Wish You A Merry Christmas"
 category: Traditional
 video: "https://www.youtube.com/watch?v=21hRFnFG_9M"
+sheetMusic: "https://www.singing-bell.com/wp-content/uploads/2021/09/We-wish-you-a-merry-Christmas_PianoBeginner_Singing-Bell.pdf"
 ---
 
 We wish you a merry Christmas,

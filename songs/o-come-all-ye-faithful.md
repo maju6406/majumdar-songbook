@@ -2,6 +2,7 @@
 title: "O Come All Ye Faithful"
 category: Carols
 video: "https://www.youtube.com/watch?v=BIdRKXtn6MQ"
+sheetMusic: "https://www.singing-bell.com/wp-content/uploads/2015/10/Adeste-Fideles_Singing-Bell.pdf"
 ---
 
 O come, all ye faithful, joyful and triumphant,

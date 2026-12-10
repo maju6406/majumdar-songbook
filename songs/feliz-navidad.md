@@ -2,6 +2,7 @@
 title: "Feliz Navidad"
 category: Pop
 video: "https://www.youtube.com/watch?v=YNGsde7zWzw"
+sheetMusic: "https://www.singing-bell.com/wp-content/uploads/2021/09/Feliz-Navidad_PianoBeginners_singing-bell.pdf"
 ---
 
 Feliz Navidad

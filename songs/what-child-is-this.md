@@ -2,6 +2,7 @@
 title: "What Child Is This"
 category: Carols
 video: "https://www.youtube.com/watch?v=wJTSVfH45qo"
+sheetMusic: "https://www.singing-bell.com/wp-content/uploads/2021/10/WhatChildIsThis_PDF_Singigng-Bell.pdf"
 ---
 
 What Child is this who, laid to rest

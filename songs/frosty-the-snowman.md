@@ -2,6 +2,7 @@
 title: "Frosty the Snowman"
 category: Classics
 video: "https://www.youtube.com/watch?v=bdEpPXVOmTA"
+sheetMusic: "https://www.singing-bell.com/wp-content/uploads/2015/11/Frosty-The-Snowman_singing-bell.pdf"
 ---
 
 Frosty the Snowman, was a jolly happy soul,

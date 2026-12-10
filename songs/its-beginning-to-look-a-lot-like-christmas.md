@@ -2,6 +2,7 @@
 title: "It's Beginning to Look a Lot Like Christmas"
 category: Classics
 video: "https://www.youtube.com/watch?v=UiZvE4ISn6Q"
+sheetMusic: "https://www.singing-bell.com/wp-content/uploads/2021/09/It_sBeginningToLookLike_PianoBeginners_Singing-bell.pdf"
 ---
 
 It's beginning to look a lot like Christmas

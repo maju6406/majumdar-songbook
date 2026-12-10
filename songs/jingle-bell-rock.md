@@ -2,6 +2,7 @@
 title: "Jingle Bell Rock"
 category: Classics
 video: "https://www.youtube.com/watch?v=Rblwisx8X7Y"
+sheetMusic: "https://notebusters.net/wp-content/uploads/2013/11/Jingle-Bell-Rock-Holiday-Sheet-Music_NOTEBUSTERS.pdf"
 ---
 
 Jingle bell, jingle bell, jingle bell rock
