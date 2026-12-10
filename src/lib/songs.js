@@ -4,6 +4,15 @@ import slugify from "./slugify.js";
 
 export { CATEGORIES };
 
+export const CATEGORY_EMOJI = {
+  Carols: "⭐",
+  Traditional: "🔔",
+  Classics: "🎄",
+  Pop: "❄️",
+  Novelty: "🎁",
+  Hanukkah: "🕎",
+};
+
 export async function getSongs() {
   const entries = await getCollection("songs");
   return entries

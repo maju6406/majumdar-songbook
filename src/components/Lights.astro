@@ -1,0 +1,18 @@
+---
+// A fixed-size strand, cropped to the screen width, so bulbs never stretch.
+const GAP = 30;
+const COUNT = 64;
+const width = GAP * COUNT;
+const wire = Array.from({ length: COUNT }, (_, i) => `Q ${i * GAP + GAP / 2} 13 ${(i + 1) * GAP} 6`).join(" ");
+---
+<div class="lights" aria-hidden="true">
+  <svg viewBox={`0 0 ${width} 22`} width={width} height="22">
+    <defs>
+      <g id="bulb"><rect x="-2" y="7" width="4" height="3" fill="#555" /><ellipse cx="0" cy="15" rx="4" ry="6" /></g>
+    </defs>
+    <path d={`M0 6 ${wire}`} fill="none" stroke="#3b4a3f" stroke-width="1.3" />
+    {Array.from({ length: COUNT }, (_, i) => (
+      <use href="#bulb" x={i * GAP + GAP / 2} class={`bulb b${i % 4}`} />
+    ))}
+  </svg>
+</div>
