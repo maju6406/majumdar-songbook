@@ -1,7 +1,7 @@
 ---
 title: "Mele Kalikimaka"
 category: Classics
-video: ""
+video: "https://www.youtube.com/watch?v=9vF3_bZ1Yks"
 ---
 
 Mele Kalikimaka is the word to say

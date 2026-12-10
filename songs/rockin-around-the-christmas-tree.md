@@ -1,7 +1,7 @@
 ---
 title: "Rockin' Around the Christmas Tree"
 category: Classics
-video: ""
+video: "https://www.youtube.com/watch?v=-se7zpa71DY"
 ---
 
 Rocking around the Christmas Tree

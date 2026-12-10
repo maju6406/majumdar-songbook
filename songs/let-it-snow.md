@@ -1,7 +1,7 @@
 ---
 title: "Let it Snow"
 category: Classics
-video: ""
+video: "https://www.youtube.com/watch?v=MYJNwt8TiWg"
 ---
 
 Oh the weather outside is frightful

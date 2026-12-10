@@ -1,7 +1,7 @@
 ---
 title: "Here Comes Santa Claus"
 category: Classics
-video: ""
+video: "https://www.youtube.com/watch?v=E_hcT51Fo-8"
 ---
 
 Here comes Santa Claus, here comes Santa Claus,

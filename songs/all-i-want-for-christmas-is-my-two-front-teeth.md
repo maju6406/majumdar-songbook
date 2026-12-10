@@ -1,7 +1,7 @@
 ---
 title: "All I Want For Christmas Is My Two Front Teeth"
 category: Novelty
-video: ""
+video: "https://www.youtube.com/watch?v=tc3qJh19dPU"
 ---
 
 All I want for Christmas

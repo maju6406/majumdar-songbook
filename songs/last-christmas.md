@@ -1,7 +1,7 @@
 ---
 title: "Last Christmas"
 category: Pop
-video: ""
+video: "https://www.youtube.com/watch?v=-YUH8Xfz-jg"
 ---
 
 [Chorus (2x):]

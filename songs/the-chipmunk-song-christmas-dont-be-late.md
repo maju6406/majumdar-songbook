@@ -1,7 +1,7 @@
 ---
 title: "The Chipmunk Song (Christmas Don't Be Late)"
 category: Novelty
-video: ""
+video: "https://www.youtube.com/watch?v=MiwaWS78f78"
 ---
 
 [Dave:] Alright you Chipmunks, Ready to sing your song?

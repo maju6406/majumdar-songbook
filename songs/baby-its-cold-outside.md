@@ -1,7 +1,7 @@
 ---
 title: "Baby It's Cold Outside"
 category: Classics
-video: ""
+video: "https://www.youtube.com/watch?v=TuvShrzC_wM"
 ---
 
 (I really can't stay) But, baby, it's cold outside

@@ -1,7 +1,7 @@
 ---
 title: "Santa Baby"
 category: Pop
-video: ""
+video: "https://www.youtube.com/watch?v=tgmV4GVY1hU"
 ---
 
 Santa Baby, slip a sable under the tree, For me.

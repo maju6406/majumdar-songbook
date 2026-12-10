@@ -1,7 +1,7 @@
 ---
 title: "Silver Bells"
 category: Classics
-video: ""
+video: "https://www.youtube.com/watch?v=8_SU6HlBefM"
 ---
 
 City sidewalks, busy sidewalks.

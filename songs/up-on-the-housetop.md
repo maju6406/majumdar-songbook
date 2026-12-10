@@ -1,7 +1,7 @@
 ---
 title: "Up On The Housetop"
 category: Traditional
-video: ""
+video: "https://www.youtube.com/watch?v=2Kmq7hh8Ofg"
 ---
 
 Up on the housetop reindeer pause,

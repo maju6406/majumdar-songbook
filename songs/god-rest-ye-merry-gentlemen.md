@@ -1,7 +1,7 @@
 ---
 title: "God Rest Ye Merry Gentlemen"
 category: Carols
-video: ""
+video: "https://www.youtube.com/watch?v=K01cCKfA-6M"
 ---
 
 God rest ye merry, gentlemen,

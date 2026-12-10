@@ -1,7 +1,7 @@
 ---
 title: "Mr. Grinch"
 category: Novelty
-video: ""
+video: "https://www.youtube.com/watch?v=zq2E3ZBs0IM"
 ---
 
 You're a mean one, Mr. Grinch

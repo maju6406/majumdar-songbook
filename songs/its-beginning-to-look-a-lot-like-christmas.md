@@ -1,7 +1,7 @@
 ---
 title: "It's Beginning to Look a Lot Like Christmas"
 category: Classics
-video: ""
+video: "https://www.youtube.com/watch?v=UiZvE4ISn6Q"
 ---
 
 It's beginning to look a lot like Christmas

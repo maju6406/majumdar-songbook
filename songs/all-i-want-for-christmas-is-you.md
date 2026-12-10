@@ -1,7 +1,7 @@
 ---
 title: "All I Want For Christmas Is You"
 category: Pop
-video: ""
+video: "https://www.youtube.com/watch?v=yfc6WBJTsQY"
 ---
 
 I don't want a lot for Christmas

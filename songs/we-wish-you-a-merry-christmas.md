@@ -1,7 +1,7 @@
 ---
 title: "We Wish You A Merry Christmas"
 category: Traditional
-video: ""
+video: "https://www.youtube.com/watch?v=21hRFnFG_9M"
 ---
 
 We wish you a merry Christmas,

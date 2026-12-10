@@ -1,7 +1,7 @@
 ---
 title: "Rudolph The Red Nosed Reindeer"
 category: Classics
-video: ""
+video: "https://www.youtube.com/watch?v=fJQqOzkcHjg"
 ---
 
 You know Dasher, and Dancer, and

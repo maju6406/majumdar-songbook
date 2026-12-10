@@ -1,7 +1,7 @@
 ---
 title: "Deck The Halls"
 category: Traditional
-video: ""
+video: "https://www.youtube.com/watch?v=dpTeAuwLx-0"
 ---
 
 Deck the halls with boughs of holly, Fa-la-la-la-la, la-la-la-la

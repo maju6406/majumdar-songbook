@@ -1,7 +1,7 @@
 ---
 title: "Santa Claus is Coming to Town"
 category: Classics
-video: ""
+video: "https://www.youtube.com/watch?v=nV5apHXHwkE"
 ---
 
 You better watch out

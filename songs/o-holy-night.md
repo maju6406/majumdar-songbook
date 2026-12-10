@@ -1,7 +1,7 @@
 ---
 title: "O Holy Night"
 category: Carols
-video: ""
+video: "https://www.youtube.com/watch?v=Vb_Pw2uZO0U"
 ---
 
 O holy night, the stars are brightly shining,

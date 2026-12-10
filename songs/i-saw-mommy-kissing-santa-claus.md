@@ -1,7 +1,7 @@
 ---
 title: "I Saw Mommy Kissing Santa Claus"
 category: Novelty
-video: ""
+video: "https://www.youtube.com/watch?v=_EzDUBT_Ocw"
 ---
 
 I saw Mommy kissing Santa Claus

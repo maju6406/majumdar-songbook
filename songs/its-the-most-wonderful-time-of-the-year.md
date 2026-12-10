@@ -1,7 +1,7 @@
 ---
 title: "It's The Most Wonderful Time of the Year"
 category: Classics
-video: ""
+video: "https://www.youtube.com/watch?v=3-Qo7TISP_E"
 ---
 
 It's the most wonderful time of the year
