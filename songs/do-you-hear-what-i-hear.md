@@ -2,6 +2,7 @@
 title: "Do You Hear What I Hear?"
 category: Carols
 video: "https://www.youtube.com/watch?v=yrLkxbjLi1A"
+sheetMusic: "https://www.singing-bell.com/wp-content/uploads/2022/12/Do-You-Hear-What-I-Hear.pdf"
 ---
 
 Said the night wind to the little lamb,

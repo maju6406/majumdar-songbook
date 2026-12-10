@@ -2,6 +2,7 @@
 title: "Up On The Housetop"
 category: Traditional
 video: "https://www.youtube.com/watch?v=2Kmq7hh8Ofg"
+sheetMusic: "https://pianosongdownload.com/wp-content/uploads/2026/07/Up-on-the-Housetop-Level-1.pdf"
 ---
 
 Up on the housetop reindeer pause,

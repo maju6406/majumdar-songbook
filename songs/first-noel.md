@@ -2,6 +2,7 @@
 title: "First Noel"
 category: Carols
 video: "https://www.youtube.com/watch?v=D5uud2fjtoo"
+sheetMusic: "https://www.singing-bell.com/wp-content/uploads/2015/11/First-Noel_Singing-Bell.pdf"
 ---
 
 The first noel the Angel did say

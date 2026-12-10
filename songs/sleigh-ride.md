@@ -2,6 +2,7 @@
 title: "Sleigh Ride"
 category: Classics
 video: "https://www.youtube.com/watch?v=CAbueVwHO94"
+sheetMusic: "https://notebusters.net/wp-content/uploads/2013/11/Sleigh-Ride-Holiday-Sheet-Music.pdf"
 ---
 
 Just hear those sleigh bells jingle-ing

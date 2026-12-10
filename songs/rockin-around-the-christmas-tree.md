@@ -2,6 +2,7 @@
 title: "Rockin' Around the Christmas Tree"
 category: Classics
 video: "https://www.youtube.com/watch?v=-se7zpa71DY"
+sheetMusic: "https://www.singing-bell.com/wp-content/uploads/2014/10/Rockin-around-the-Christmas-Tree-Free-PDF-Singing-Bell.pdf"
 ---
 
 Rocking around the Christmas Tree

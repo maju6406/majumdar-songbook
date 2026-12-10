@@ -2,6 +2,7 @@
 title: "O Christmas Tree"
 category: Traditional
 video: "https://www.youtube.com/watch?v=5cedch21Ens"
+sheetMusic: "https://www.singing-bell.com/wp-content/uploads/2021/09/Christmas-Tree_F_PianoBeginners_Singing-Bell.pdf"
 ---
 
 O Christmas Tree, O Christmas tree,

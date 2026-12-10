@@ -2,6 +2,7 @@
 title: "Walking in a Winter Wonderland"
 category: Classics
 video: "https://www.youtube.com/watch?v=Dc8mBcsBgYg"
+sheetMusic: "https://www.singing-bell.com/wp-content/uploads/2021/09/Winter-Wonderland_PIanoBeginners_Singing-Bell.pdf"
 ---
 
 Sleigh bells ring, are you listening,

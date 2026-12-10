@@ -2,6 +2,7 @@
 title: "White Christmas"
 category: Classics
 video: "https://www.youtube.com/watch?v=upJQ-0Vnhl4"
+sheetMusic: "https://www.singing-bell.com/wp-content/uploads/2021/09/White-Christmas_PianoBeginners_Singing-Bell.pdf"
 ---
 
 I'm dreaming of a white Christmas

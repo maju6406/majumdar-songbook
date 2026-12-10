@@ -2,6 +2,7 @@
 title: "O Holy Night"
 category: Carols
 video: "https://www.youtube.com/watch?v=Vb_Pw2uZO0U"
+sheetMusic: "https://www.christmasmusicsongs.com/PDF-o-holy-night/o-holy-night-sheet-music-key-of-c.pdf"
 ---
 
 O holy night, the stars are brightly shining,

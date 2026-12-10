@@ -2,6 +2,7 @@
 title: "Deck The Halls"
 category: Traditional
 video: "https://www.youtube.com/watch?v=dpTeAuwLx-0"
+sheetMusic: "https://www.christmasmusicsongs.com/deck-the-halls-sheet-music.html"
 ---
 
 Deck the halls with boughs of holly, Fa-la-la-la-la, la-la-la-la

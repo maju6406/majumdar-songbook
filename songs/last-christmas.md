@@ -2,6 +2,7 @@
 title: "Last Christmas"
 category: Pop
 video: "https://www.youtube.com/watch?v=-YUH8Xfz-jg"
+sheetMusic: "https://www.singing-bell.com/wp-content/uploads/2021/09/Last-Christmas_PianoBeginners_Singing-bell.pdf"
 ---
 
 [Chorus (2x):]

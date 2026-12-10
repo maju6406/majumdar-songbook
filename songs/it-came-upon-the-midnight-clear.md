@@ -2,6 +2,7 @@
 title: "It Came Upon The Midnight Clear"
 category: Carols
 video: "https://www.youtube.com/watch?v=IodNwwXRwOg"
+sheetMusic: "https://www.singing-bell.com/wp-content/uploads/2016/10/It-Came-Upon-a-Midnight-Clear_Singing-Bell.pdf"
 ---
 
 It came upon the midnight clear,

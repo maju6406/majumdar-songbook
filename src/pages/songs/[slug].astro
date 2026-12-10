@@ -16,13 +16,27 @@ const stanzas = song.lyrics.split(/\n\s*\n/).map((s) => s.split("\n"));
     <a class="icon-btn" href={base} aria-label="All songs">
       <svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M15 5l-7 7 7 7"/></svg>
     </a>
-    <div class="tools">
+    <div class="tools song-tools">
       <button class="icon-btn text-btn" type="button" id="smaller" aria-label="Smaller text">A−</button>
       <button class="icon-btn text-btn" type="button" id="larger" aria-label="Larger text">A+</button>
       <button class="icon-btn" type="button" id="share" aria-label="Share song">
         <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg>
       </button>
       <ThemeToggle />
+      {(song.video || song.sheetMusic) && (
+        <div class="song-resources">
+          {song.video && (
+            <a class="icon-btn" href={song.video} target="_blank" rel="noopener" aria-label="Hear the melody (opens in a new tab)" title="Hear the melody">
+              <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 3v18M17 3v18M3 8h4m-4 8h4M17 8h4m-4 8h4"/></g></svg>
+            </a>
+          )}
+          {song.sheetMusic && (
+            <a class="icon-btn" href={song.sheetMusic} target="_blank" rel="noopener" aria-label="Sheet music (opens in a new tab)" title="Sheet music">
+              <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M9 18V5l12-2v13M9 9l12-2"/><ellipse fill="currentColor" cx="6" cy="18" rx="4" ry="3"/><ellipse fill="currentColor" cx="18" cy="16" rx="4" ry="3"/></svg>
+            </a>
+          )}
+        </div>
+      )}
     </div>
   </Fragment>
 
@@ -34,12 +48,6 @@ const stanzas = song.lyrics.split(/\n\s*\n/).map((s) => s.split("\n"));
         {song.melody && <span>Melody: {song.melody}</span>}
         {song.lyricsBy && <span>Lyrics: {song.lyricsBy}</span>}
       </p>
-    )}
-    {song.video && (
-      <a class="melody-link" href={song.video} target="_blank" rel="noopener">
-        <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>
-        Hear the melody
-      </a>
     )}
     <div class="lyrics">
       {stanzas.map((lines) => <p>{lines.map((l) => <span class="line">{l}</span>)}</p>)}

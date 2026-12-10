@@ -2,6 +2,7 @@
 title: "Jingle Bells"
 category: Traditional
 video: "https://www.youtube.com/watch?v=3CWJNqyub3o"
+sheetMusic: "https://www.singing-bell.com/wp-content/uploads/2021/09/JingleBell_PianoBeginners_Singing-bell.pdf"
 ---
 
 Dashing through the snow

@@ -2,6 +2,7 @@
 title: "God Rest Ye Merry Gentlemen"
 category: Carols
 video: "https://www.youtube.com/watch?v=K01cCKfA-6M"
+sheetMusic: "https://pianosongdownload.com/wp-content/uploads/2026/07/God-Rest-Ye-Merry-Gentlemen-Easy.pdf"
 ---
 
 God rest ye merry, gentlemen,

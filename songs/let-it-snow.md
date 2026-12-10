@@ -2,6 +2,7 @@
 title: "Let it Snow"
 category: Classics
 video: "https://www.youtube.com/watch?v=MYJNwt8TiWg"
+sheetMusic: "https://www.singing-bell.com/wp-content/uploads/2017/11/Let-it-Snow-Singing-Bell.pdf"
 ---
 
 Oh the weather outside is frightful

@@ -2,6 +2,7 @@
 title: "Have Yourself a Merry Little Christmas"
 category: Classics
 video: "https://www.youtube.com/watch?v=rEXWDMFU4xU"
+sheetMusic: "https://www.singing-bell.com/wp-content/uploads/2021/09/HaveYourselfAMerryLittleChristmas_PianoBeginners_Singing-bell.pdf"
 ---
 
 Have yourself a merry little Christmas

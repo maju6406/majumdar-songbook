@@ -2,6 +2,7 @@
 title: "Rudolph The Red Nosed Reindeer"
 category: Classics
 video: "https://www.youtube.com/watch?v=fJQqOzkcHjg"
+sheetMusic: "https://www.singing-bell.com/wp-content/uploads/2021/09/Rudolph_PianoBeginner_Singing-Bell.pdf"
 ---
 
 You know Dasher, and Dancer, and
