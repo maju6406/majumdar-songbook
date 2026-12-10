@@ -1,7 +1,7 @@
 ---
 import Base from "../../layouts/Base.astro";
 import ThemeToggle from "../../components/ThemeToggle.astro";
-import { getSongs } from "../../lib/songs.js";
+import { getSongs, CATEGORY_EMOJI } from "../../lib/songs.js";
 
 export async function getStaticPaths() {
   return (await getSongs()).map((song) => ({ params: { slug: song.slug }, props: { song } }));
@@ -41,7 +41,7 @@ const stanzas = song.lyrics.split(/\n\s*\n/).map((s) => s.split("\n"));
   </Fragment>
 
   <article class="song">
-    <p class="song-cat">{song.category}</p>
+    <p class="song-cat"><span aria-hidden="true">{CATEGORY_EMOJI[song.category]} </span>{song.category}</p>
     <h1>{song.title}</h1>
     {(song.melody || song.lyricsBy) && (
       <p class="song-info">
@@ -50,7 +50,12 @@ const stanzas = song.lyrics.split(/\n\s*\n/).map((s) => s.split("\n"));
       </p>
     )}
     <div class="lyrics">
-      {stanzas.map((lines) => <p>{lines.map((l) => <span class="line">{l}</span>)}</p>)}
+      {stanzas.map((lines, i) => (
+        <>
+          {i > 0 && <div class="orn" aria-hidden="true">✦ ❄ ✦</div>}
+          <p>{lines.map((l) => <span class="line">{l}</span>)}</p>
+        </>
+      ))}
     </div>
   </article>
   <p class="toast" id="toast" role="status" aria-live="polite"></p>
