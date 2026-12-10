@@ -1,7 +1,7 @@
 ---
 title: "Dreidel Song"
 category: Hanukkah
-video: ""
+video: "https://www.youtube.com/watch?v=ETPlDKT4hdM"
 ---
 
 I have a little dreidel

@@ -1,7 +1,7 @@
 ---
 title: "Jingle Bell Rock"
 category: Classics
-video: ""
+video: "https://www.youtube.com/watch?v=Rblwisx8X7Y"
 ---
 
 Jingle bell, jingle bell, jingle bell rock

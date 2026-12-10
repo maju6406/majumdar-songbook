@@ -1,7 +1,7 @@
 ---
 title: "Hark The Herald Angels Sing"
 category: Carols
-video: ""
+video: "https://www.youtube.com/watch?v=xqooC4ZG75Y"
 ---
 
 Hark! the Herald Angels sing,

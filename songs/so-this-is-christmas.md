@@ -1,7 +1,7 @@
 ---
 title: "So this is Christmas"
 category: Pop
-video: ""
+video: "https://www.youtube.com/watch?v=LN0fAwky9Fs"
 ---
 
 So this is Christmas

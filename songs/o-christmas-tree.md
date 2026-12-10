@@ -1,7 +1,7 @@
 ---
 title: "O Christmas Tree"
 category: Traditional
-video: ""
+video: "https://www.youtube.com/watch?v=5cedch21Ens"
 ---
 
 O Christmas Tree, O Christmas tree,

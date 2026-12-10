@@ -1,7 +1,7 @@
 ---
 title: "Oh Little Town of Bethlehem"
 category: Carols
-video: ""
+video: "https://www.youtube.com/watch?v=sI7_TGZaOIE"
 ---
 
 Oh little town of Bethlehem, how still we see thee lie

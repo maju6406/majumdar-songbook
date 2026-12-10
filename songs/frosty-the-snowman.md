@@ -1,7 +1,7 @@
 ---
 title: "Frosty the Snowman"
 category: Classics
-video: ""
+video: "https://www.youtube.com/watch?v=bdEpPXVOmTA"
 ---
 
 Frosty the Snowman, was a jolly happy soul,

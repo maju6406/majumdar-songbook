@@ -1,7 +1,7 @@
 ---
 title: "Walking in a Winter Wonderland"
 category: Classics
-video: ""
+video: "https://www.youtube.com/watch?v=Dc8mBcsBgYg"
 ---
 
 Sleigh bells ring, are you listening,

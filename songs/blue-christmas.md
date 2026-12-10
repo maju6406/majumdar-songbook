@@ -1,7 +1,7 @@
 ---
 title: "Blue Christmas"
 category: Classics
-video: ""
+video: "https://www.youtube.com/watch?v=FS_e7sFfMN0"
 ---
 
 I'll have a Blue Christmas without you

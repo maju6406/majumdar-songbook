@@ -1,7 +1,7 @@
 ---
 title: "Silent Night, Holy Night"
 category: Carols
-video: ""
+video: "https://www.youtube.com/watch?v=nEH7_2c644Q"
 ---
 
 Silent night, holy night,

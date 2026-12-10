@@ -1,7 +1,7 @@
 ---
 title: "It Came Upon The Midnight Clear"
 category: Carols
-video: ""
+video: "https://www.youtube.com/watch?v=IodNwwXRwOg"
 ---
 
 It came upon the midnight clear,

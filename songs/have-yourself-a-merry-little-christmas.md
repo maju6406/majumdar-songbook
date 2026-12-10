@@ -1,7 +1,7 @@
 ---
 title: "Have Yourself a Merry Little Christmas"
 category: Classics
-video: ""
+video: "https://www.youtube.com/watch?v=rEXWDMFU4xU"
 ---
 
 Have yourself a merry little Christmas

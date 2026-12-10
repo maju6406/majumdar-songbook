@@ -1,7 +1,7 @@
 ---
 title: "White Christmas"
 category: Classics
-video: ""
+video: "https://www.youtube.com/watch?v=upJQ-0Vnhl4"
 ---
 
 I'm dreaming of a white Christmas

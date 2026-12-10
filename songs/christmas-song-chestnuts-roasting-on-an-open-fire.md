@@ -1,7 +1,7 @@
 ---
 title: "Christmas Song (Chestnuts Roasting On An Open Fire)"
 category: Classics
-video: ""
+video: "https://www.youtube.com/watch?v=ItVwZGhf3Tw"
 ---
 
 Chestnuts roasting on an open fire

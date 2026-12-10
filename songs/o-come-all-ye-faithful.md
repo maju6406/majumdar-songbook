@@ -1,7 +1,7 @@
 ---
 title: "O Come All Ye Faithful"
 category: Carols
-video: ""
+video: "https://www.youtube.com/watch?v=BIdRKXtn6MQ"
 ---
 
 O come, all ye faithful, joyful and triumphant,

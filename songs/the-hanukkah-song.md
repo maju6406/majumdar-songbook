@@ -1,7 +1,7 @@
 ---
 title: "The Hanukkah Song"
 category: Hanukkah
-video: ""
+video: "https://www.youtube.com/watch?v=SZBYeZV1EqY"
 ---
 
 "Okay...

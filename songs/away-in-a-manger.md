@@ -1,7 +1,7 @@
 ---
 title: "Away In A Manger"
 category: Carols
-video: ""
+video: "https://www.youtube.com/watch?v=GeXQaoeYfcA"
 ---
 
 Away in a manger,

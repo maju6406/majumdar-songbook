@@ -1,7 +1,7 @@
 ---
 title: "A Holly Jolly Christmas"
 category: Classics
-video: ""
+video: "https://www.youtube.com/watch?v=FXtPpXbrNkQ"
 ---
 
 Have a holly, jolly Christmas;

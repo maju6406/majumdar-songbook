@@ -1,7 +1,7 @@
 ---
 title: "Jingle Bells"
 category: Traditional
-video: ""
+video: "https://www.youtube.com/watch?v=3CWJNqyub3o"
 ---
 
 Dashing through the snow

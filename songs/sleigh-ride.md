@@ -1,7 +1,7 @@
 ---
 title: "Sleigh Ride"
 category: Classics
-video: ""
+video: "https://www.youtube.com/watch?v=CAbueVwHO94"
 ---
 
 Just hear those sleigh bells jingle-ing

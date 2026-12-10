@@ -1,7 +1,7 @@
 ---
 title: "I'll Be Home for Christmas"
 category: Classics
-video: ""
+video: "https://www.youtube.com/watch?v=i3KO_EgKe5E"
 ---
 
 I'll be home for Christmas
