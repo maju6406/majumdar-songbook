@@ -29,8 +29,29 @@ function apply(on) {
   on && !still.matches ? start() : stop();
 }
 
+let hold;
+let longPressed = false;
+const openGame = () => import("./sleigh.js").then((m) => m.openSleigh(toggle));
+const cancelHold = () => clearTimeout(hold);
+
 apply(localStorage.getItem("snow") !== "off");
-toggle?.addEventListener("click", () => {
+toggle?.addEventListener("pointerdown", () => {
+  longPressed = false;
+  hold = setTimeout(() => {
+    longPressed = true;
+    navigator.vibrate?.(30);
+  }, 600);
+});
+toggle?.addEventListener("pointerup", () => {
+  cancelHold();
+  if (longPressed) openGame();
+});
+for (const type of ["pointerleave", "pointercancel"]) toggle?.addEventListener(type, cancelHold);
+toggle?.addEventListener("contextmenu", (e) => e.preventDefault());
+toggle?.addEventListener("keydown", () => (longPressed = false));
+toggle?.addEventListener("click", (e) => {
+  if (longPressed) return (longPressed = false);
+  if (e.shiftKey) return openGame();
   const on = toggle.getAttribute("aria-pressed") !== "true";
   localStorage.setItem("snow", on ? "on" : "off");
   apply(on);

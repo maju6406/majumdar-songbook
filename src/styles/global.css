@@ -233,6 +233,38 @@ main {
   border-radius: 999px; background: var(--accent); color: var(--bg); text-decoration: none;
 }
 
+#snow-toggle { -webkit-touch-callout: none; user-select: none; -webkit-user-select: none; }
+.sleigh {
+  position: fixed; inset: 0; z-index: 50; display: flex; flex-direction: column;
+  background: color-mix(in srgb, var(--bg) 94%, transparent); color: var(--text);
+}
+.sleigh-bar {
+  display: flex; align-items: center; gap: 0.75rem;
+  padding: max(0.5rem, env(safe-area-inset-top)) max(0.75rem, env(safe-area-inset-right)) 0.5rem max(1rem, env(safe-area-inset-left));
+  background: var(--holly); color: var(--on-holly);
+}
+.sleigh-score { font: 700 1.375rem var(--ui); min-width: 2ch; font-variant-numeric: tabular-nums; }
+.sleigh-lives { flex: 1; letter-spacing: 0.15em; }
+.sleigh-close { color: inherit; font-size: 1.25rem; }
+.sleigh canvas { flex: 1; width: 100%; min-height: 0; touch-action: none; }
+.sleigh-card {
+  position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+  width: min(20rem, calc(100% - 2rem)); padding: 1.5rem; border-radius: 1.25rem; text-align: center;
+  background: var(--surface); border: 1px solid var(--line); box-shadow: 0 12px 40px rgb(0 0 0 / 0.25);
+}
+.sleigh-card[hidden] { display: none; }
+.sleigh-card h2 { margin: 0 0 0.5rem; font: 400 2rem/1.1 var(--display); color: var(--accent); }
+.sleigh-card p { margin: 0.5rem 0; }
+.sleigh-art { font-size: 3rem; line-height: 1; }
+.sleigh-legend { color: var(--muted); }
+.sleigh-final { font: 700 1.5rem var(--ui); color: var(--gold); }
+.sleigh-card button {
+  display: block; width: 100%; min-height: var(--tap); margin-top: 0.75rem; border-radius: 999px;
+  font: 600 1rem var(--ui); cursor: pointer;
+}
+.sleigh-go { border: 0; background: var(--accent); color: var(--bg); }
+.sleigh-back { border: 1px solid var(--line); background: transparent; color: var(--text); }
+
 @media (hover: hover) {
   .song-list a:hover, .icon-btn:hover { background: var(--accent-soft); }
   .topbar .icon-btn:hover { background: rgb(255 255 255 / 0.18); }

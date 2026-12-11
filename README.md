@@ -14,6 +14,7 @@ Lyrics for family holiday sing-alongs. It's a mobile-first static site built wit
 - Share a song with your phone's share sheet
 - **Hear the melody** opens a hand-picked YouTube video
 - **Sheet music** opens a PDF or its download page when available
+- A hidden sleigh game for bored carolers. Hint: hold the snowflake.
 
 Video (film strip) and sheet music (music note) icons stay in the upper-right toolbar while you scroll.
 
