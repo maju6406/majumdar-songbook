@@ -228,6 +228,10 @@ main {
 .notfound { text-align: center; padding: 3rem 0; }
 .notfound h1 { font: 400 2rem/1.15 var(--display); color: var(--accent); text-wrap: balance; }
 .notfound-art { margin: 0; font-size: 3rem; }
+.about { text-align: center; padding: 2rem 0 3rem; }
+.about img { display: block; width: min(100%, 22rem); height: auto; margin: 0 auto; }
+.about h1 { font: 400 2rem/1.15 var(--display); color: var(--accent); }
+.about p { color: var(--muted); text-wrap: balance; }
 .button {
   display: inline-grid; place-items: center; min-height: var(--tap); padding: 0 1.25rem;
   border-radius: 999px; background: var(--accent); color: var(--bg); text-decoration: none;
